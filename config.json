@@ -2,12 +2,12 @@
   "last_version": {
     "major": 0,
     "minor": 8,
-    "third": 2
+    "third": 3
   },
   "minimum_version": {
     "major": 0,
     "minor": 8,
-    "third": 2
+    "third": 3
   },
   "changelog": "~ Improved",
   "update_url": "https://github.com/dmitrijutkin214-beep/wumpus-builds/releases/download/0.8.3/WumpusVPN-0.8.3-release.apk",
