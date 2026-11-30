@@ -2,13 +2,13 @@
   "last_version": {
     "major": 0,
     "minor": 8,
-    "third": 0
+    "third": 1
   },
   "minimum_version": {
     "major": 0,
     "minor": 8,
-    "third": 0
+    "third": 1
   },
-  "update_url": "https://github.com/dmitrijutkin214-beep/wumpus-builds/releases/download/0.8.0/WumpusVPN-0.8.0-release.apk",
+  "update_url": "https://github.com/dmitrijutkin214-beep/wumpus-builds/releases/download/0.8.1/WumpusVPN-0.8.1-release.apk",
   "sign": "C21B2E26F389E1F104BC70C4C8503B7DF8EE2AF9CC14BFDA8AEAC435F1358454"
 }
